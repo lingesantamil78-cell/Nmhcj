@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Event Registration</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<h1 class="title">Event Registration</h1>
+
+<form id="form">
+
+<div class="box slide1">
+
+<h3>Personal Information</h3>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="date">
+
+<div class="radio">
+
+<label><input type="radio" name="g"> Male</label>
+
+<label><input type="radio" name="g"> Female</label>
+
+<label><input type="radio" name="g"> Other</label>
+
+</div>
+
+</div>
+
+<div class="box slide2">
+
+<h3>Event Selection</h3>
+
+<select>
+
+<option>Select Event</option>
+
+<option>Workshop</option>
+
+<option>Seminar</option>
+
+<option>Hackathon</option>
+
+</select>
+
+<div class="radio">
+
+<label><input type="radio" name="mode"> Online</label>
+
+<label><input type="radio" name="mode"> Offline</label>
+
+</div>
+
+</div>
+
+<div class="box slide3">
+
+<h3>Additional Details</h3>
+
+<input type="text" placeholder="College / Company">
+
+<input type="file">
+
+<textarea placeholder="Comments or Expectations"></textarea>
+
+</div>
+
+<div class="buttons">
+
+<button type="submit">Register</button>
+
+<button type="reset">Clear</button>
+
+</div>
+
+</form>
+
+<div class="success" id="successBox">
+
+✔ Registration Successful
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
